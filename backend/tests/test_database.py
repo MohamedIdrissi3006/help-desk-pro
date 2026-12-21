@@ -1,5 +1,7 @@
 from sqlalchemy import create_engine, text
+
 from app.core.config import settings
+
 
 def test_database_conenction():
     engine = create_engine(settings.database_url)
