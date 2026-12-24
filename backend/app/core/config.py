@@ -8,5 +8,7 @@ class Settings(BaseSettings):
     secret_key: str
     jwt_algorithm: str = "HS256"
     access_token_expire_minutes: int = 60
+    first_admin_email: str | None = None
+    first_admin_password: str | None = None
 
 settings = Settings()
